@@ -181,6 +181,6 @@ ls config/syspulse.conf.tmp.* 2>/dev/null && echo "Remove stray config temps"
 - Reports and alerts use `logs/syspulse.log`; generated files land in `reports/`.
 - See `docs/proposal_template.md` and `docs/report_outline.md` for course submission drafts.
 
-## License
+## License 
 
 Educational use for CSE 210. Extend under `modules/`; update this README if you change menu numbers or CLI contracts.
