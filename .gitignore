@@ -1,0 +1,21 @@
+# SysPulse Monitor — ignore runtime artifacts, keep structure via .gitkeep
+
+# Log output (retain logs/ directory)
+logs/*
+!logs/.gitkeep
+
+# Generated reports (retain reports/ directory)
+reports/*
+!reports/.gitkeep
+
+# Editor / OS junk
+*~
+.*.swp
+.DS_Store
+Thumbs.db
+
+# Test runner scratch (should be removed by trap; ignore if left behind)
+tests/.tmp_syspulse_*
+
+# Optional local overrides (uncomment if you add secrets)
+# config/local.conf

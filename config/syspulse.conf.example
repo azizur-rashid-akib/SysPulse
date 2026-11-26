@@ -1,0 +1,37 @@
+# =============================================================================
+# SysPulse Monitor — reference configuration (CSE 210)
+# =============================================================================
+# Copy to config/syspulse.conf and adjust for your lab VM:
+#   cp config/syspulse.conf.example config/syspulse.conf
+#
+# Format rules:
+#   - One KEY=value per line (no spaces around =)
+#   - Lines starting with # are comments
+#   - Percent thresholds must be integers from 1 to 100
+#   - TOP_PROC_COUNT and REFRESH_INTERVAL must be positive integers
+#   - LOG_PATH and REPORT_PATH may be relative to the project root or absolute
+# =============================================================================
+
+# --- Alert thresholds (percent, 1–100) --------------------------------------
+# CPU_THRESHOLD: Trigger CPU-related WARNING/CRITICAL alerts at or above this %.
+CPU_THRESHOLD=80
+
+# RAM_THRESHOLD: Trigger memory-related alerts at or above this % used.
+RAM_THRESHOLD=85
+
+# DISK_THRESHOLD: Trigger disk alerts when any monitored mount's Use% is at/above this.
+DISK_THRESHOLD=90
+
+# --- Display & refresh ------------------------------------------------------
+# TOP_PROC_COUNT: Default number of processes in top lists and report sections.
+TOP_PROC_COUNT=10
+
+# REFRESH_INTERVAL: Default seconds between refreshes in live watch/dashboard modes.
+REFRESH_INTERVAL=5
+
+# --- Paths --------------------------------------------------------------------
+# LOG_PATH: Append-only runtime log (alerts, actions, audit events).
+LOG_PATH=logs/syspulse.log
+
+# REPORT_PATH: Directory for timestamped diagnostic reports (.txt / .md).
+REPORT_PATH=reports
